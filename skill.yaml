@@ -1,0 +1,5 @@
+name: "skill-scout"
+title: "Skill Scout — スキル探し＋検品"
+description: "Search for external skills on skills.sh and GitHub, then audit a candidate repository read-only before installing anything: execution commands, network destinations, touched paths, credential mentions and dangerous patterns, returned as a Markdown report. No install function by design."
+category: "Work and knowledge"
+include_in_prompt: false
